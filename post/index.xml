@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts :: My New Hugo Site</title>
+    <link>https://quentineugen.github.io/post/index.html</link>
+    <description></description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 25 Oct 2025 22:51:10 +0700</lastBuildDate>
+    <atom:link href="https://quentineugen.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Blogtest</title>
+      <link>https://quentineugen.github.io/post/blogtest/index.html</link>
+      <pubDate>Sat, 25 Oct 2025 22:51:10 +0700</pubDate>
+      <guid>https://quentineugen.github.io/post/blogtest/index.html</guid>
+      <description>Welcome to my Blog this is my test text No.2 test text print(“Hello Everyone”)</description>
+    </item>
+  </channel>
+</rss>
